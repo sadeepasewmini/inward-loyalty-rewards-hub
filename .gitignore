@@ -1,0 +1,31 @@
+# WordPress Plugin .gitignore
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs & Databases
+*.log
+*.sql
+*.sqlite
+
+# Archives & Temporary files
+*.zip
+*.tar.gz
+*.tmp
+*.bak
+
+# Node & Composer dependencies (if used in future)
+node_modules/
+vendor/
